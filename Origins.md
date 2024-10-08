@@ -1,5 +1,5 @@
 ## Base Origins:
-#### Origins can be selected or changed by using the [Orb of Origin](https://github.com)!
+Origins can be selected or changed by using the [Orb of Origin](https://github.com)!
 
 ---------------------------------------
 ### Arachnid
