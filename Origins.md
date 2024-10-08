@@ -3,7 +3,7 @@ Origins can be selected or changed by using the [Orb of Origin](https://github.c
 
 ---------------------------------------
 ### Arachnid
-- Built with incredible climbing prowess and the ability to trap foes.
+- Description: Built with incredible climbing prowess and the ability to trap foes.
 
 - **Health:** 14
 
@@ -32,7 +32,7 @@ Origins can be selected or changed by using the [Orb of Origin](https://github.c
 ---------------------------------------
 
 ### Blazeborn
-- Descendants and rulers of the nether. Extremely burny.
+- Description: Descendants and rulers of the nether. Extremely burny.
 
 - **Health:** 20
 
