@@ -5,7 +5,7 @@ Origins are selective classes that grants the player new abilities, but often wi
 
 | Origins | Description|
 | -------- | ------- |
-| [Arachnid](https://github.com) | Built with incredible climbing prowess and the ability to trap foes.|
+| [Arachnid](https://github.com/valornetorg/descentgithubwiki/wiki/Arachnid) | Built with incredible climbing prowess and the ability to trap foes.|
 | Blazeborn | $80     |
 | March    | $420    |
 
