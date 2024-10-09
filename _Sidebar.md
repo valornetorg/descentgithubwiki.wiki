@@ -1,2 +1,2 @@
-## Popular Sections
+## Sections
 ###  [Origins](https://github.com/valornetorg/descentgithubwiki/wiki/Origins)
