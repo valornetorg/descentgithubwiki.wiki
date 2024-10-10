@@ -1,4 +1,4 @@
-An orb used to reset a player's origin. Can be obtained via crafting or a one time quest at [Varros](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
+An orb used to reset a player's origin. Can be obtained via crafting or a one time quest at [Varros](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable).
 
 ## Recipe:
 
