@@ -2,10 +2,10 @@ Origins are selective classes that grants the player new abilities, but often wi
 
 
 ## Origin Masteries:
-To gain mastery XP, a player needs to complete a list of 10 tasks/milestones, some that are specific to each origin (these grant 20 xp, but usually harder). A player gets 10 xp per task completion, and 50 xp per milestone completion. Every mastery level is 100 xp to levelup, and the max current level is 10. Upon reaching max mastery of that origin, it can evolve. Evolutions continue the mastery track, but with every few levels grants new ability unlocks and rewards. Players can also complete commissions from the commission board for additional mastery xp.
+To gain mastery XP, a player needs to complete tasks/milestones, some that are specific to each origin (these grant 20 xp, but usually harder). A player gets 10 xp per task completion, and 50 xp per milestone completion. Every mastery level is 100 xp to levelup. Upon reaching max mastery of that origin, it can evolve. Evolutions continue the mastery track, but with every few levels grants new ability unlocks and rewards. Players can also complete commissions from the commission board for additional mastery xp.
 
 ### Players get 5 of these tasks every 24 hours [10 xp]:
-- Kill # of (mob type) [with (equipped armor)/(weapon]
+- Kill # of (mob type) with (weapon)
 - Breed # of (animal type)
 - Enchant # (item)
 - Craft # (item)
@@ -14,6 +14,7 @@ To gain mastery XP, a player needs to complete a list of 10 tasks/milestones, so
 - Fish at [y level, light level, time of day]
 - Mine # of (block type) with (tool)
 
+[Milestones can be found on each origin's page]
 
 
 ## Base Origins:
