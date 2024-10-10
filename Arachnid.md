@@ -20,7 +20,7 @@
 3. [Spider Eyes] Claim Banner
 4. +5,000 Marks
 5. +10 Survival Mastery XP
-6. [Spider] 
+6. [Spider] Tab Icon
 7. +5,000 Marks
 8. +10 Survival Mastery XP
 9. [In Your Walls] Tab Title
