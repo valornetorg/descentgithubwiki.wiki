@@ -24,6 +24,7 @@
 7. +5,000 Marks
 8. +10 Survival Mastery XP
 9. [In Your Walls] Tab Title
+10. [BLACK WIDOW] Evolution
 
 ## Evolution Quest
 Evolution: [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
