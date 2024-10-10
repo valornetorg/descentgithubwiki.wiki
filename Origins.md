@@ -1,6 +1,7 @@
-## Origin Masteries:
 Origins are selective classes that grants the player new abilities, but often with a tradeoff. Origins can be selected or changed by using the [Orb of Origin](https://github.com).
 
+
+## Origin Masteries:
 ## Base Origins:
 
 | Origins | Description|
