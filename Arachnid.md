@@ -13,3 +13,6 @@
 
 ## Weaknesses
 - **Arthopod** - Damage from Bane of Arthopod is increased.
+
+
+Evolution: [Black Widow](https://github.com)
