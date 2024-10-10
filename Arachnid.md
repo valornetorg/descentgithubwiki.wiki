@@ -14,6 +14,10 @@
 ## Weaknesses
 - **Arthopod** - Damage from Bane of Arthopod is increased.
 
+## Origin Mastery
+1. 1,000 Marks
+2. 
+
 ## Evolution Quest
 Evolution: [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
 
