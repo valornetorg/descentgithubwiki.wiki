@@ -15,6 +15,6 @@
 - **Arthopod** - Damage from Bane of Arthopod is increased.
 
 ## Evolution Quest
-Evolution: [Black Widow](https://github.com)
+Evolution: [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
 
 1. Reach Origin Mastery level 10
