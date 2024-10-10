@@ -1,11 +1,11 @@
 # Welcome to the Descent wiki!
 
-Descent is a Vanilla+ server with Origins and new features to explore!
+- Descent is a Vanilla+ server with Origins and new features to explore!
+- Check out our pages on the right side of your screen to navigate to the pages.
 
-Check out our pages on the right side of your screen to navigate to the pages.
 
->
->
+-------
+
 
 ### Most Recent Changelogs:
 _Version 1.1.0.0_
