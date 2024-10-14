@@ -24,7 +24,7 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 | [Arachnid](https://github.com/valornetorg/descentgithubwiki/wiki/Arachnid) | Built with incredible climbing prowess and the ability to trap foes. |
 | [Blazeborn](https://github.com/valornetorg/descentgithubwiki/wiki/Blazeborn) | Descendants and rulers of the Nether. Extremely burny. |
 | Coplem    | A copper golem created by man, infused with a soul. |
-| Elytrian  | Fused with the shell of former creatures that soared with the Elytra. |
+| [Elytrian](https://github.com/valornetorg/descentgithubwiki/wiki/Elytrian)  | Fused with the shell of former creatures that soared with the Elytra. |
 | Enderian  | A corrupted and warped being, flourishing in the End. |
 | Feline    | Equipped with paws and a tail, extremely sneaky. |
 | Human     | Resilience to anything. Adapt to anything. Indomitable willpower. |
