@@ -3,14 +3,14 @@
 - **Raging Flames Multiplier**: 1.77x Damage
 - **Damage from Snowballs**: 2 damage
 - **Damage from Water**: 2 damage
-- **Magma Munch Regeneration Rate**: 2 health
-- **Magma Munch Feed Rate**: 1 hunger
+- **Flame Embodiment Rate**: 2 health
+- **Magma Munch Rate**: 1 hunger
 
 ## Passives
-- **Tangle** - Slight chance to immobilize  your target with a cobweb when attacking them.
-- **Weave** - You can craft a cobweb with 2 string in any crafting menu.
-- **8 Eyed** - Nearby targets stuck in cobwebs will begin glowing for you only.
-- **Climb** - Can climb blocks like you can ladders.
+- **Raging Flames** - Deal additional damage whilst on fire.
+- **Flame Embodiment** - You cannot take fire/lava damage and you also heal slowly in lava.
+- **Magma Munch** - While in lava you regenerate food and saturation at a quick rate.
+- **Hot Blooded** - Poisons burn up in your body and will not work.
 
 ## Weaknesses
 - **Hydrophobic** - You take damage from water and snowballs.
@@ -18,7 +18,7 @@
 ## Origin Mastery
 1. +1,000 Marks
 2. +10 Survival Mastery XP
-3. [Flames] Claim Banner
+3. [On Flames] Claim Banner
 4. +5,000 Marks
 5. +10 Survival Mastery XP
 6. [Fire] Tab Icon
