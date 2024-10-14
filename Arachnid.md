@@ -14,6 +14,10 @@
 ## Weaknesses
 - **Arthopod** - Damage from Bane of Arthopod is increased.
 
+## Milestones
+- **Venom Training**: Drink 5 poison potions.
+- **Weaving A Web**: Craft 256 cobwebs.
+
 ## Origin Mastery
 1. +1,000 Marks
 2. +10 Survival Mastery XP
