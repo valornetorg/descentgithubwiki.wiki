@@ -6,6 +6,10 @@
 - **Armor Cap**: Iron
 - **Altitude Restlessness Requirement**: 94 Blocks
 
+## Abilities
+- **Gliding** (CD: 5s): Begins gliding as if you have an elytra.
+- **Boost** (CD: 30s): Shoots up into the sky with an incredible jump.
+
 ## Passives
 - **Tangle** - Slight chance to immobilize  your target with a cobweb when attacking them.
 - **Weave** - You can craft a cobweb with 2 string in any crafting menu.
