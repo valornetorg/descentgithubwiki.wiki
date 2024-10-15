@@ -21,13 +21,13 @@
 ## Origin Mastery
 1. +1,000 Marks
 2. +10 Survival Mastery XP
-3. [Spider Eyes] Claim Banner
+3. +50 Survival Mastery XP
 4. +5,000 Marks
 5. +10 Survival Mastery XP
-6. [Spider] Tab Icon
+6. +50 Survival Mastery XP
 7. +5,000 Marks
 8. +10 Survival Mastery XP
-9. [In Your Walls] Tab Title
+9. +50 Survival Mastery XP
 10. [BLACK WIDOW] Evolution
 
 ## Evolution Quest
