@@ -11,15 +11,17 @@
 - **Boost** (CD: 30s): Shoots up into the sky with an incredible jump.
 
 ## Passives
-- **Tangle** - Slight chance to immobilize  your target with a cobweb when attacking them.
-- **Weave** - You can craft a cobweb with 2 string in any crafting menu.
-- **8 Eyed** - Nearby targets stuck in cobwebs will begin glowing for you only.
-- **Climb** - Can climb blocks like you can ladders.
+- **Failed Attempts** - You take half fall damage and half kinetic damage.
 
 ## Weaknesses
 - **Claustrophobic** - Gain negative effects when directly underneath a block
 - **Altitude Restlessness** - Must sleep above Y 94.
 - **Lightweight** - Armor is capped to iron and below.
+
+## Milestones
+- **Dive Bomb**: Kill 30 mobs whilst gliding.
+- ****: 
+
 
 ## Origin Mastery
 1. +1,000 Marks
