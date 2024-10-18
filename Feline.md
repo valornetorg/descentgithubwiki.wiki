@@ -5,6 +5,10 @@
 - **Athletic Height**: 3.2 blocks
 - **Water Confliction Amplifier**: x2
 
+## Milestones
+- **Turns Have Tabled**: Kill 250 creepers
+- **Stealthy Enough?**: Kill the warden
+
 
 ## Passives  
 - **Catlike Grace** – Immune to all fall damage.  
