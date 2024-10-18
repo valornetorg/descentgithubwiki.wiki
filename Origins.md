@@ -35,7 +35,7 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 ## Evolved Origins: [COMING SOON]
 | Origins   | Description |
 | --------- | ----------- |
-| [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Something truly terrifying, a stealthy predator that thrives for the hunt. |
+| [Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Something truly terrifying, a stealthy predator that thrives for the hunt. |
 | [Wildfire](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | A master of the flames with immense control over them. |
 | [Irolem](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Tanky and formidable, one with purpose to defend. |
 | [Angel](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Evolved from the elytrian, its wings blessed from grace. |
