@@ -32,3 +32,15 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 | Shulk     | A thick shell covering the body. Extremely tough. |
 
 
+## Evolved Origins: [COMING SOON]
+| Origins   | Description |
+| --------- | ----------- |
+| [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Something truly terrifying, a stealthy predator that thrives for the hunt. |
+| [Wildfire](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | A master of the flames with immense control over them. |
+| [Irolem](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Tanky and formidable, one with purpose to defend. |
+| [Angel](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Evolved from the elytrian, its wings blessed from grace. |
+| [Beast](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | A fierce fighter with primal instincts, claws sharp as blades. |
+| [Superhuman](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Through trials and time, developed abilities to survive even the toughest situations|
+| [Reaper](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Collector of the souls, and user of its own. |
+| [Sentry](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | A fortress of defense. Extremely extremely super duper tough. |
+
