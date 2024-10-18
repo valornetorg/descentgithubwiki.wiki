@@ -19,6 +19,10 @@
 - **Potion Sickness** – Suffers damage upon drinking potions.  
 - **Warped Vision** – Cannot see players wearing a pumpkin on their head.  
 
+## Milestones
+- **Acquainted**: Die to the void 25 times.
+- **Chorus Symphony**: Eat 500 chorus fruit.
+
 
 ## Origin Mastery  
 1. +1,000 Marks  
