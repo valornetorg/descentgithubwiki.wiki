@@ -18,6 +18,7 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 
 
 ## Base Origins:
+These are the base origins of the game, can be chosen by any player.
 
 | Origins   | Description |
 | --------- | ----------- |
@@ -33,6 +34,8 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 
 
 ## Evolved Origins: [COMING SOON]
+These origins are evolved via requirements and quests.
+
 | Origins   | Description |
 | --------- | ----------- |
 | [Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Something truly terrifying, a stealthy predator that thrives for the hunt. |
@@ -44,3 +47,9 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 | [Reaper](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | Collector of the souls, and user of its own. |
 | [Sentry](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | A fortress of defense. Extremely extremely super duper tough. |
 
+## Unique Origins:
+These origins are locked behind quests, or are simply exclusive.
+
+| Origins   | Description |
+| --------- | ----------- |
+| [Dragonborn](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable) | PLACEHOLDER ORIGIN  |
