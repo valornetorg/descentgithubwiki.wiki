@@ -28,9 +28,9 @@
 7. +5,000 Marks
 8. +10 Survival Mastery XP
 9. [PLACEHOLDER]
-10. [BLACK WIDOW] Evolution
+10. [WIDOW] Evolution
 
 ## Evolution Quest
-Evolution: [Black Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
+Evolution: [Widow](https://github.com/valornetorg/descentgithubwiki/wiki/Page-Currently-Unavailable)
 
 1. Reach Origin Mastery level 10
