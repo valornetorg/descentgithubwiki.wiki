@@ -26,7 +26,7 @@ To gain mastery XP, a player needs to complete tasks/milestones, some that are s
 | Coplem    | A copper golem created by man, infused with a soul. |
 | [Elytrian](https://github.com/valornetorg/descentgithubwiki/wiki/Elytrian)  | Fused with the shell of former creatures that soared with the Elytra. |
 | [Enderian](https://github.com/valornetorg/descentgithubwiki/wiki/Enderian)| A corrupted and warped being, flourishing in the End. |
-| Feline    | Equipped with paws and a tail, extremely sneaky. |
+| [Feline](https://github.com/valornetorg/descentgithubwiki/wiki/Feline)    | Equipped with paws and a tail, extremely sneaky. |
 | Human     | Resilience to anything. Adapt to anything. Indomitable willpower. |
 | Lich      | A bony husk of a creature. Nasty. |
 | Shulk     | A thick shell covering the body. Extremely tough. |
