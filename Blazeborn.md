@@ -15,6 +15,12 @@
 ## Weaknesses
 - **Hydrophobic** - You take damage from water and snowballs.
 
+
+## Milestones
+- **Hot Springs**: Take 500 damage from Hydrophobic.
+- **Permanent Soak**: Spend 3 in game days in lava.
+
+
 ## Origin Mastery
 1. +1,000 Marks
 2. +10 Survival Mastery XP
