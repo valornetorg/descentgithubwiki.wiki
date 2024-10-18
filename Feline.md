@@ -5,10 +5,6 @@
 - **Athletic Height**: 3.2 blocks
 - **Water Confliction Amplifier**: x2
 
-## Milestones
-- **Turns Have Tabled**: Kill 250 creepers
-- **Stealthy Enough?**: Kill the warden
-
 
 ## Passives  
 - **Catlike Grace** – Immune to all fall damage.  
@@ -23,7 +19,9 @@
 - **Water Confliction** – While in water, have heavy weakness.  
 - **String Frenzy** – Goes crazy for string.  
 
----
+## Milestones
+- **Turns Have Tabled**: Kill 250 creepers
+- **Stealthy Enough?**: Kill the warden
 
 ## Origin Mastery  
 1. +1,000 Marks  
