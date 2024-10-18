@@ -20,7 +20,7 @@
 
 ## Milestones
 - **Dive Bomb**: Kill 30 mobs whilst gliding.
-- ****: 
+- **Bungee Jumping**: Survive a fall of 350 blocks.
 
 
 ## Origin Mastery
